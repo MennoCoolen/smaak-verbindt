@@ -1,0 +1,5 @@
+.dish-photo{display:grid;grid-template-columns:minmax(150px,220px) minmax(0,1fr);align-items:stretch;margin:0 0 27px;min-height:180px;border:1px solid #ffffff24;background:#141a12}
+.dish-photo img{display:block;width:100%;height:100%;min-height:180px;max-height:210px;object-fit:contain;background:#0d110c}
+.dish-photo figcaption{display:flex;flex-direction:column;justify-content:center;gap:12px;padding:20px 24px;color:#c5bdab;font:9px/1.65 var(--mono);letter-spacing:.07em}
+.dish-photo figcaption span:first-child{color:#d6aa59;letter-spacing:.12em}
+@media(max-width:700px){.dish-photo{grid-template-columns:minmax(110px,40%) minmax(0,1fr);min-height:150px;margin-bottom:23px}.dish-photo img{min-height:150px;max-height:175px}.dish-photo figcaption{padding:13px;font-size:8px;gap:8px}}

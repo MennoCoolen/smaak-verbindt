@@ -1,0 +1,39 @@
+/* Subtle motion layers for the digital dining atmosphere. */
+.hero-art{background-image:url('assets/texture-1.jpg')}
+.hero-art{animation:art-in 1.5s both,art-breathe 18s 1.5s ease-in-out infinite alternate}
+.hero-orbit{animation:orbit-breathe 7s ease-in-out infinite;will-change:transform}
+.hero-orbit:after{animation:spin 95s linear infinite}
+.hero-art:before{content:"";position:absolute;z-index:1;left:0;right:0;top:-20%;height:1px;background:linear-gradient(90deg,transparent,#e0b75f99,transparent);box-shadow:0 0 16px #d8aa5970;animation:scan 9s ease-in-out infinite}
+.hero-crosshair{animation:crosshair-glow 4s ease-in-out infinite}
+.hero h1 em{animation:title-signal 8s steps(1,end) infinite}
+.mark{animation:mark-glow 5s ease-in-out infinite}
+.intro-spark{animation:spark-turn 22s linear infinite}
+.quote-lines{translate:-8vw 0;animation:quote-drift 32s linear infinite}
+.course-card{transition:transform .4s cubic-bezier(.2,.8,.2,1),border-color .4s,box-shadow .4s}
+.course-card:hover{box-shadow:0 12px 38px #0005,0 0 24px #d8aa5910}
+.course-image:before{content:"";position:absolute;z-index:1;inset:0 auto 0 -70%;width:35%;background:linear-gradient(90deg,transparent,#f3d9941b,transparent);transform:skewX(-18deg);transition:left .7s ease}
+.course-card:hover .course-image:before{left:130%}
+.course-card .course-arrow{transition:transform .35s ease,background .35s,color .35s,box-shadow .35s}
+.course-card:hover .course-arrow{box-shadow:0 0 17px #d8aa5960}
+.recipe-dialog[open] .dialog-shell{animation:dialog-arrive .42s cubic-bezier(.2,.8,.2,1) both}
+.recipe-dialog[open] .dialog-image img{animation:image-arrive .8s cubic-bezier(.2,.8,.2,1) both}
+.recipe-dialog[open] .dialog-body>*{animation:content-arrive .5s both}
+.recipe-dialog[open] .dialog-body>*:nth-child(2){animation-delay:.06s}
+.recipe-dialog[open] .dialog-body>*:nth-child(3){animation-delay:.1s}
+.recipe-dialog[open] .dialog-body>*:nth-child(4){animation-delay:.14s}
+.recipe-dialog[open] .dialog-body>*:nth-child(5){animation-delay:.18s}
+.recipe-dialog[open] .dialog-body>*:nth-child(6){animation-delay:.22s}
+.round-link b,.dialog-done b{transition:transform .3s ease}
+.dialog-done:hover b{transform:translate(3px,-3px)}
+@keyframes art-breathe{from{background-position:48% 47%;filter:saturate(.8) contrast(1.08)}to{background-position:52% 53%;filter:saturate(1.08) contrast(1.14)}}
+@keyframes orbit-breathe{0%,100%{scale:1}50%{scale:1.025}}
+@keyframes scan{0%,8%{top:-12%;opacity:0}18%{opacity:.8}68%{opacity:.42}88%,100%{top:112%;opacity:0}}
+@keyframes crosshair-glow{0%,100%{text-shadow:0 0 0 transparent;opacity:.72}50%{text-shadow:0 0 12px #e0b75f;opacity:1}}
+@keyframes title-signal{0%,94%,97%,100%{text-shadow:0 0 0 transparent;transform:none}95%{text-shadow:2px 0 #d56545,-2px 0 #74b28c;transform:translateX(1px)}96%{text-shadow:-2px 0 #d56545,2px 0 #74b28c;transform:translateX(-1px)}}
+@keyframes mark-glow{0%,100%{box-shadow:0 0 0 #d8aa5900}50%{box-shadow:0 0 17px #d8aa592b}}
+@keyframes spark-turn{to{transform:rotate(360deg)}}
+@keyframes quote-drift{to{translate:8vw 0}}
+@keyframes dialog-arrive{from{opacity:0;transform:translateY(14px) scale(.99)}to{opacity:1;transform:none}}
+@keyframes image-arrive{from{transform:scale(1.06);filter:saturate(.5)}to{transform:scale(1);filter:saturate(.85)}}
+@keyframes content-arrive{from{opacity:0;transform:translateY(9px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}

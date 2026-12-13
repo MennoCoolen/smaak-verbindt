@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#10150e" />
+  <meta name="description" content="SMAAK VERBINDT — een feestmenu in vier gangen, om samen te maken en te delen." />
+  <title>SMAAK VERBINDT — een feestmenu in vier gangen</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="glitch.css" />
+  <link rel="stylesheet" href="source.css?v=2" />
+  <link rel="stylesheet" href="motion.css?v=1" />
+  <link rel="stylesheet" href="photo.css?v=1" />
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="wordmark" href="#home" aria-label="Smaak Verbindt, startpagina"><span class="mark">S<span>·</span>V</span><span class="wordmark-text">SMAAK<br>VERBINDT</span></a>
+    <nav class="main-nav" aria-label="Hoofdnavigatie">
+      <a href="#menu">Het menu</a><a href="#verhaal">Het idee</a>
+    </nav>
+    <a class="nav-cta" href="#menu">Ontdek de gangen <span>↘</span></a>
+    <button class="menu-toggle" aria-label="Open navigatie" aria-expanded="false"><i></i><i></i></button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-art" aria-hidden="true"><div class="hero-orbit"></div><div class="hero-crosshair">SV / 04</div><div class="hero-index">GATHER<br>TOGETHER</div></div>
+      <div class="hero-content">
+        <p class="eyebrow"><span class="live-dot"></span> EEN DIGITALE TAFEL — 2026</p>
+        <h1>Smaak<br><em>verbindt.</em></h1>
+        <p class="hero-deck">Vier gangen. Eén tafel. Een feestmenu om samen te ontdekken, te bereiden en van te genieten.</p>
+        <a class="round-link" href="#menu"><span>Schuif aan</span><b>↘</b></a>
+      </div>
+      <div class="hero-caption"><span>01 — 04</span><span>DEEL HET MOMENT</span><span>50°50' N · 4°21' E</span></div>
+      <div class="scroll-hint"><span></span> SCROLL OM TE ONTDEKKEN</div>
+    </section>
+
+    <section class="intro-band" id="verhaal">
+      <span class="section-tag">[ EEN FEESTMENU IN VIER GANGEN ]</span>
+      <p>Een tafel wordt bijzonder door <i>wie</i> eraan zit. Een menu wordt herinnering door <i>wat</i> je deelt.</p>
+      <span class="intro-spark">✳</span>
+    </section>
+
+    <section class="menu-section" id="menu">
+      <div class="section-heading"><div><p class="eyebrow">VAN EERSTE HAP TOT LAATSTE LEPEL</p><h2>Het menu<span class="gold-dot">.</span></h2></div><p class="heading-note">Kies een gang om het recept<br>te openen en samen te koken.</p></div>
+      <div class="course-grid" id="course-grid" aria-label="De vier gangen"></div>
+      <div class="menu-footer"><span>04 GANGEN</span><span>GEMAAKT OM TE DELEN</span><span>SCROLL / KIES / GENIET</span></div>
+    </section>
+
+    <section class="closing-quote"><div class="quote-lines" aria-hidden="true">SMAAK / SAMEN / SFEER / SMAAK / SAMEN / SFEER /</div><p>Goed eten smaakt<br><em>beter samen.</em></p><span class="quote-star">✳</span><a href="#menu">TERUG NAAR HET MENU ↑</a></section>
+  </main>
+  <footer class="site-footer"><a class="footer-brand" href="#home">SMAAK<span>·</span>VERBINDT</a><span>Een feestmenu in vier gangen</span><span>RECEPTEN: DELICIOUS. MAGAZINE · ABSTRACTE BEELDEN: EIGEN WERK</span><a href="#home">NAAR BOVEN ↑</a></footer>
+
+  <dialog class="recipe-dialog" id="recipe-dialog" aria-labelledby="recipe-title">
+    <div class="dialog-shell">
+      <div class="dialog-image"><img id="dialog-image" alt=""><div class="image-label" id="image-label"></div><button class="close-dialog" aria-label="Sluiten">×</button></div>
+      <div class="dialog-body">
+        <div class="dialog-topline"><span id="dialog-number">01 / VOORGERECHT</span><span class="dialog-status"><i></i> RECEPT ACTIEF</span></div>
+        <h2 id="recipe-title"></h2>
+        <div class="recipe-meta" id="recipe-meta"></div>
+        <figure class="dish-photo"><img id="dish-photo-image" alt=""><figcaption><span>ORIGINELE RECEPTFOTO · DELICIOUS. MAGAZINE</span><span id="dish-photo-credit"></span></figcaption></figure>
+        <div class="recipe-columns"><section><h3>Ingrediënten</h3><ul id="ingredients"></ul><div id="tools-wrap"><h3 class="tools-title">Kookgerei</h3><p id="tools"></p></div><div id="tip-wrap" class="recipe-tip"><span>VARIATIETIP</span><p id="tip"></p></div></section><section><h3>Bereiding</h3><ol id="steps"></ol></section></div>
+        <p class="recipe-source" id="recipe-source"></p>
+        <div class="dialog-bottom"><span>DEEL SMAAK · DEEL SAMENZIJN</span><button class="dialog-done">Klaar, terug naar het menu <b>↗</b></button></div>
+      </div>
+    </div>
+  </dialog>
+  <div class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

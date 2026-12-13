@@ -1,0 +1,2 @@
+@keyframes glitch{0%,100%{filter:none;transform:none}18%{filter:drop-shadow(3px 0 #cb5b37) drop-shadow(-3px 0 #4ab17b);transform:translateX(1px)}36%{transform:translateX(-2px)}55%{filter:drop-shadow(-2px 0 #cb5b37);transform:translateX(2px)}76%{transform:translateX(-1px)}}
+.course-card.glitch{animation:glitch .34s steps(2,end)}
